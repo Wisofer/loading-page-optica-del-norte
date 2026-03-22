@@ -141,6 +141,17 @@ export function Footer() {
 
         <div className="border-t border-zinc-800 pt-8 text-center text-sm text-zinc-500">
           <p>&copy; {new Date().getFullYear()} {BUSINESS_NAME}. Todos los derechos reservados.</p>
+          <p className="mt-2 text-xs text-zinc-500">
+            Desarrollado por{' '}
+            <a
+              href="https://www.cowib.es"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-semibold text-zinc-200 no-underline transition hover:text-white hover:no-underline"
+            >
+              COWIB
+            </a>
+          </p>
         </div>
       </div>
     </footer>
