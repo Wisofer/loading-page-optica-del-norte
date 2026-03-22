@@ -1,0 +1,5 @@
+# Node 20+ para Next 16 y @tailwindcss/oxide. Si el deploy sigue fallando por caché,
+# usa el Dockerfile de la raíz (Railway/Coolify lo detectan solos).
+
+[variables]
+NIXPACKS_NODE_VERSION = "20"
